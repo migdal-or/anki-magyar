@@ -383,16 +383,10 @@ hétköznap	weekday
 alap	fundamental, base
 törvény	law
 tisztelet	respect
-alkotmány	constitution
-elérés, vívmány	achievement
-megtestesít	to embody
 test	body
-folytonosság	continuity
-egység	unity
 emlék	memory
 forradalom	revolution
 harc	war, fight
-alapítás	foundation
 visel valamit	to wear something
 nyomtat	print
 olvas	read
@@ -540,91 +534,52 @@ kollégium	dormitory
 játszótér	playground
 fodrász	hairdresser
 hentes	butcher
-előzmény	background, prior event
-birodalom, császárság	empire
-királyság	kingdom
 rész	part
 jelentős, meghatározó	significant
-korlátozott	limited
-önállóság	autonomy
+korlátozott	limitedy
 hír	news
 érkezik	to arrive
-kitör/kirobban	to break out
 nyomda	press
 börtön	prison
-ifjak	youngsters
 gyűlik	to gather
-polgárság	bourgeoisie
-követelés	demand
-maguk mellé állít	to make them stand by them
-kiszabadít	to get sy free
 cipő	bread loaf / shoe
 kesztyű	glove
 papucs	slippers
 ágy	bed
 bőrönd	suitcase
 kifejezések	expressions
-uralkodás	reign
-elköteleződni	to commit
 végleges	final
 vég	end
 jobb	right
 bal	left
-ereklye	relic
-körmenet	procession
 kör	round
 terület	territory
 háború	war
-kivonul	to withdraw
 hadsereg	army
 támogat	support
 átvesz	to take over
-egypártrendszer	one party system
-kialakít	create, establish
 eltérő	different
-vall	profess/hold views
 egyház	church institution
-értelmiség	intelligentsia
-üldöz	to persecute
 gyűlölt, utál	hate
 vezető	leader
-honfoglalás	conquest
-sztyeppe	steppe
-vándorlás	wandering, migration
 követ	follow
-törzs	tribe
-Kárpát-medence	Carpathian Basin
 letelepedni	to settle
-hűség	loyalty
 remény	hope
 hónap	month
 halál	death
-trónviszály	throne conflict
 kiad	issue, publish
 legfontosabb	most important
-közjogi	public law
 ami, amely	which
-nemesek	nobles
 jog	law, right
 összegez	summarize
 származik	come from, originate
-harcot vív	fight
 határ	border
 csatlakozik	join
-seregek	troops
-terjeszkedés	expansion
-harangszó	bell ring
-diadal	victory
-fénykor	golden age
 válik	become
-hódoltság	occupation
 súlyos	severe
-vereség	defeat
 központ	center
 közel	approximately
 közül	among
-kiemelkedik	stand out
-ostrom	siege
 elveszít	lose
 százalék	percent
 indul	begin, start, depart
@@ -632,38 +587,20 @@ szület	be born
 társadalmi	social
 változás	change
 zajlott	take place, happen
-nádor	king's representative
 jóváhagyás	approval
 felelős	responsible
 kormány	government
 tag	member
-belügyminiszter	minister of interior
-pénzügyminiszter	minister of finance
-hadügyminiszter	minister of war
 ipar	industry
 kereskedelem	trade
 köz	common, public
 tudomány	science
-mezőgazdaság	agriculture
-összekötő	connecting
-kőhíd	stone bridge
 cél	goal
 hivatalos	official
 védelem	protection
-keret	frame, framework
-viszony	relation
-lebontás	dismantling, abolition
-lever	suppress
-tábornok	army general
-letesz	put down
 fegyver	gun, arms
-honvédtiszt	army officer
-kivégez	execute, kill
-itél	to sentence
-kényszermunká	forced labour
 legtöbb	most (en)
 közigazgatas	public administration
-vértanú	martyr
 Mennyi	How much
 Hány	How many
 gyufa	matches
@@ -712,15 +649,8 @@ majd	later / then
 soha	never
 megbeszélés	discussion meeting
 kiállítás	exhibition
-kiegyezés	compromise
-megtorlás	reprisal, repression
 ellen	against
-ellenállás	resistance
-tárgyalás	negotiation
-létrejött	was created, established
 tart	to last; to remain open/closed
-tekinthető	can be seen as...
-átalakulás	transition
 magadat	yourself accusative
 egymás	each other accusative
 magamat	myself
@@ -795,52 +725,32 @@ nadrág	pants
 valamit	something
 állatkert	zoo
 járda	sidewalk
-lemondás	resignation
-báb	puppet
-hadszíntér	battlefield
 többség	majority; predominantly
 vidéki	rural, countryside
 zsidó	Jewish
 áldozat	victim
-tehető	is estimated
-megtámad	to attack
-tengelyhatalmak	Axis Powers
 csapat	team; troops, platoon
-megszáll	to occupy
 őszi	autumnal, of autumn
 mintegy	about, approximately
 aláírás	signature
-békeszerződés, békediktátum	peace treaty
 csökken	to decrease
-reked	to get stuck
 alapvető	main, fundamental
-felülvizsgálat	revision
 valamin kívül	outside of something
-trónörökös	heir to the throne
-merénylő	assassin
-meggyilkol	to kill
-szövetséges	Allied, Allies
 szemben	opposite
 szinte	nearly, almost
 több	more
-hurcol	deport, drag away
 döntés	decision, award
-jóvátétel	reparation
 továbbá	furthermore
 kötelez	oblige
 ígér	promise
 valami ellenére	despite something
 elhagy	to leave (a place)
-felszámol	to crush, dismantle
 kijelöl	appoint, designate
-fémjelzett	associated with
 temetés	funeral
 rendszer	system
 váltás	change, switch
-megszűnik	cease to exist
 választás	election
 választ	choose
-köztársaság	republic
 elnök	president, chairman
 alakul	be formed
 végleg	for good, permanently
@@ -851,18 +761,12 @@ nép	folk
 dallam	melody
 lekottáz	notate, transcribe
 lejegyez	record, write down
-képviselő	representative
 színvonal	standard, level
-alkotó	creator (artist)
 mű	work of art
 alak	figure
 dicsér	praise
 veszély	danger
-folyóirat	journal
 kapu	gate
-előd	predecessor
-összefonódás	connection, entanglement
-vallomás	confession
 változat	version
 tétel	item
 öröm	joy
@@ -870,71 +774,174 @@ hattyú	swan
 szív	heart
 különleges	special
 elfogad	accept, adopt
-hatályba lép	enter into force
 biztos	sure
 érték	value
 megőriz	preserve
 képvisel	represent
-módosít	to amend
 költségvetés	budget
-végrehajtó	executive
 kapcsolat	relationship
 bizalom	confidence, trust
 irányít	direct
-összehangol	to coordinate
 jogszabály	legal regulation
-rendvédelem	defence
 ügy	case, affairs
 környezet	environment
-beruházás	investment
-település	settlement
-őrködik	oversee
-államszervezet	state organization
 fölött, felett	above, over
 titkos	secret
 legfeljebb	at most
 alkalom	occasion
-főparancsnok	commander in chief
-alakuló ülés	inaugural session
-összehív	convene, call together
-feloszlat	dissolve
 eset	case
-feljesztés, feljődes	improvement, development
-jogegyenlőség	legal equality
-egyezmény	convention
-joghatóság	jurisdiction
 alábbi	following
-megkülönböztet	distinguish, differentiate
-egyesülési szabadság	freedom of association
-lelkiismereti szabadság	freedom of conscience
-szólásszabadság	freedom of speech
-sajtószabadság	freedom of the press
-fogyatékkal élők	people with disabilities
-mérföldkő	milestone
-megsemmisit	destroy
 korlát	barrier, limit, restriction
 érdek	interest
-méltóság	dignity
 eljárás	trial
 vélemény	opinion
-nyilvánítás	declaration, manifestation
 büntetés	penalty
-eltöröl	abolish
 sért	injure, violate
-elidegenít	alienate
-tájegység	geographical region
 tó	lake
 szomszéd	neighbor
-Alföld	Great Hungarian Plain
 alj	bottom, foot
 domb	hill
 kerület	district
 rendelkezik	to have
-Szépművészeti Múzeum	Museum of Fine Arts
 jellegzetes	distinctive
 szokás	tradition
 amelyek	which, that
-vonatkozás	aspect, regard
 gulyás	herdsman, goulash
 alapanyag	ingredient
 őrölt	ground
+adó	tax
+akkor	then, in that case
+albérlet	sublet, rented flat
+amikor	when (relative)
+azaz	that is, i.e.
+azonban	however
+aztán	then, afterwards
+átszáll	to change (transport)
+befejez	to finish
+bejelentkezik	to log in, register
+beutaló	referral
+biztosítás	insurance
+bonyolult	complicated
+borravaló	tip (gratuity)
+bár	although
+bárki	anyone
+bérlő	tenant
+cserél	to exchange, change
+cég	company
+egyszerű	simple
+egyáltalán	at all
+elintéz	to sort out, handle
+elkezd	to begin (perfective)
+ellenőriz	to check, verify
+elérhető	available
+elöl	in front
+előfizetés	subscription
+enged	to allow
+eredmény	result
+ezért	therefore, that is why
+ébred	to wake up
+érez	to feel
+érvényes	valid
+étlap	menu
+felejt	to forget
+felszáll	to get on, board
+feltétel	condition
+felé	toward
+fent	up, above
+fog	will (future auxiliary)
+fájdalom	pain
+főleg	mainly
+ha	if
+hagy	to leave, to let
+hamar	soon, quickly
+hasonló	similar
+hiba	mistake, fault
+hisz	to believe
+hiszen	since, after all
+hiányzik	to be missing, to miss
+hátul	at the back
+hív	to call
+időnként	occasionally
+időpont	appointment, point in time
+illetve	respectively, or rather
+ilyen	such, like this
+ingyenes	free of charge
+irány	direction
+így	like this, this way
+javít	to repair, correct
+jelenleg	currently
+jelszó	password
+járat	service, route (transport)
+jövő	future, next
+kell	must, need, have to
+kipróbál	to try out
+kitölt	to fill in
+kivétel	exception
+kérelem	application, request
+késik	to be late
+később	later
+költözik	to move (house)
+különben	otherwise
+különbség	difference
+különböző	various, different
+legalább	at least
+lemond	to cancel, give up
+lent	down, below
+leszáll	to get off
+letölt	to download
+láz	fever
+lényeges	essential
+lépés	step
+magyaráz	to explain
+megfelelő	suitable, appropriate
+megoldás	solution
+menetrend	timetable
+miatt	because of
+mind	all (of them)
+mint	as, than, like
+mutat	to show
+mégis	nevertheless
+múlt	past, last
+nemrég	recently
+nyomtatvány	form (document)
+nyugta	receipt
+nélkül	without
+oltás	vaccination
+olyan	such, like that
+pedig	while, whereas
+rak	to put, to place
+rendel	to order
+rezsi	utilities (costs)
+rögtön	right away
+sajnálom	I am sorry
+szabály	rule
+szerződés	contract
+szolgáltató	provider
+számára	for (someone)
+számít	to matter, to count
+szükséges	necessary
+sürgős	urgent
+sőt	even, moreover
+takarít	to clean (a room)
+tapasztalat	experience
+tehát	so, therefore
+tele	full
+telefonszám	phone number
+természetesen	naturally, of course
+tesz	to put, to do
+tulajdonos	owner
+történik	to happen
+tűnik	to seem
+ugyanaz	the same
+ugyanis	namely, because
+utal	to transfer (money)
+utolsó	last
+úgy	like that, that way
+üres	empty
+üzenet	message
+vagyis	in other words
+valószínű	probable
+vigyáz	to be careful, to take care
+vissza	back
+visz	to carry, to take
+viszont	however, on the other hand
