@@ -536,7 +536,7 @@ fodrász	hairdresser
 hentes	butcher
 rész	part
 jelentős, meghatározó	significant
-korlátozott	limitedy
+korlátozott	limited
 hír	news
 érkezik	to arrive
 nyomda	press
